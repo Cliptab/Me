@@ -1,0 +1,6 @@
+telethon
+aiohttp
+python-dotenv
+edge-tts
+Pillow
+google-genai
